@@ -319,6 +319,9 @@ main{padding:0 max(3vw,14px) 80px}
 .dl{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
 .dl a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid #c7cbe8;
   background:#fff;color:#1e1b4b;font:600 14px Lexend,sans-serif;text-decoration:none}
+.more{margin:0 0 12px;font-size:14px}
+.more summary{cursor:pointer;font:600 14px Lexend,sans-serif;color:#4338ca;min-height:32px;display:flex;align-items:center}
+.more ul{margin:6px 0 0;padding-left:18px;line-height:1.7}.more a{color:#1e1b4b}
 .dl a:first-child{background:#4338ca;border-color:#4338ca;color:#fff}
 .topic{margin:26px 0 0;background:var(--bg);border:1px solid var(--line);border-radius:18px;
   padding:clamp(14px,2.4vw,26px);scroll-margin-top:72px}
@@ -378,6 +381,12 @@ pre:not(.out){padding-top:7mm}
 <a href="LLM_Foundations_for_Agent_Builders_PRINT.pdf">PDF · print (99 pages)</a>
 <a href="LLM_Foundations_tested_code.zip">Tested code (.zip)</a>
 <a href="https://github.com/phani0526/learning-agentic-ai">Source on GitHub</a></div>
+<details class="more"><summary>More free resources from the series</summary><ul>
+<li><a href="../handbooks/Python-for-Agentic-AI.pdf">Python for Agentic AI</a>: handbook, 65 pages</li>
+<li><a href="../handbooks/Inside_a_Large_Language_Model_Visual_Guide.pdf">Inside a Large Language Model</a>: visual guide, 13 sheets · <a href="../posters/Inside_a_Large_Language_Model_Poster.pdf">poster</a></li>
+<li><a href="../handbooks/Building-AI-Applications-Field-Manual.pdf">Building Applications with AI: Field Manual</a>: 31 pages</li>
+<li>Cheat sheets: <a href="../cheatsheets/Python_for_Agentic_AI_Cheat_Sheet_Booklet.pdf">booklet</a> · <a href="../cheatsheets/Asyncio_Cheat_Sheet_A3.pdf">asyncio</a> · <a href="../cheatsheets/httpx_Pydantic_Cheat_Sheet_A3.pdf">httpx and Pydantic</a> · <a href="../cheatsheets/pytest_Agent_Essentials_Cheat_Sheet_A3.pdf">pytest and agent essentials</a></li>
+</ul></details>
 <div class="meta">Edition 1 · web · as of November 2026 · facts that change fast carry a <span class="vf">verify</span> tag ·
 <a href="../">All volumes of Learning Agentic AI</a></div></div>
 <section id="pg-howto" class="topic " style="--c:#4338ca;--bg:#f8f9fc;--line:#c7cbe8"><div class="zoom"><div class="hdr"><div class="num">★</div><div><div class="kick">START HERE · HOW THIS BOOKLET WORKS</div><h2 class="h1">The model inside the loop</h2></div><div class="ver">one function, five layers around it</div></div><div class="body"><div class="mm"><b>Mental model:</b> an LLM is a <b>stateless function</b> from a list of tokens to a probability for every possible next token. Training fixed its weights; at run time you only control the <b>input</b> (the context) and <b>how you pick</b> from the output (sampling). Everything an agent does is code wrapped around that function.</div><div class="row "><div class="card fill"><h3><span class="tag" style="background:#0f766e">basic</span><span>Where each chapter sits in an agent</span></h3>
