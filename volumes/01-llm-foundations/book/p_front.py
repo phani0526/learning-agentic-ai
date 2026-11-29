@@ -65,7 +65,7 @@ how it was trained, how you steer it, and how it gets attacked.</div>
 <div class="cv-ed">Edition 1 · as of November 2026 · facts that change fast carry a <span class="vf">verify</span> tag</div>
 <div class="cv-foot"><div class="l"><b>Each section is tagged</b> {tags}<br>
 Python 3.12+ · uv · httpx · Pydantic 2 · tiktoken · NumPy · MCP SDK 2 · every ✓ TESTED listing was run</div>
-<a class="r" href="https://github.com/phani0526/phani-ai-journey">github.com/phani0526/<br>phani-ai-journey</a></div></section>"""
+<a class="r" href="https://github.com/phani0526/learning-agentic-ai">github.com/phani0526/<br>learning-agentic-ai</a></div></section>"""
 
 
 def howto() -> dict:

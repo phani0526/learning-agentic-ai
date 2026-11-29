@@ -77,4 +77,4 @@ Model names, prices and library details change quickly. Facts marked *verify* in
 
 ---
 
-**phani ai journey** · Learning with AI · [GitHub](https://github.com/phani0526/phani-ai-journey)
+**phani ai journey** · Learning with AI · [GitHub](https://github.com/phani0526)

@@ -260,7 +260,7 @@ def back() -> dict:
 <div class="blurb">One model, six chapters: from the gradient step that sets the weights to the prompt injection that
 hijacks them. Built while learning, with AI as a co-pilot, and laid out as a booklet to keep on the desk.
 Share it freely with anyone starting out in agentic AI.</div>
-<div class="links"><a class="lk" href="https://github.com/phani0526/phani-ai-journey"><b>GITHUB</b><div>github.com/phani0526/<br>phani-ai-journey</div></a>
+<div class="links"><a class="lk" href="https://github.com/phani0526/learning-agentic-ai"><b>GITHUB</b><div>github.com/phani0526/<br>learning-agentic-ai</div></a>
 <a class="lk" href="https://www.youtube.com/@phani-ai-journey"><b>YOUTUBE</b><div>youtube.com/<br>@phani-ai-journey</div></a></div>
 <div class="refs"><b>Further reading:</b> Vaswani et al., <i>Attention Is All You Need</i> (2017) · Brown et al., <i>Language Models are
 Few-Shot Learners</i> (2020) · Ouyang et al., <i>InstructGPT</i> (2022) · Bai et al., <i>Constitutional AI</i> (2022) · Min et al.,
