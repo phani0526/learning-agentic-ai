@@ -1,0 +1,6 @@
+# One lint setup for local runs and CI (the books target Python 3.12+).
+target-version = "py312"
+
+[lint]
+select = ["E", "F", "W", "B", "UP", "RUF"]
+ignore = ["E501", "RUF001", "RUF003", "E702"]

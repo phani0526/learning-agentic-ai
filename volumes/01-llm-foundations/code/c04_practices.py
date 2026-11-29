@@ -2,7 +2,7 @@
 
 import logging
 import time
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 
 
@@ -10,7 +10,7 @@ def fstring_demo() -> list[str]:
     # region: fstrings
     model, ms, cost, toks = "gpt-x", 1234.5678, 0.004321, 1234567
     share, name = 0.4567, "o'neil"
-    when = datetime(2026, 1, 9, 14, 5, tzinfo=timezone.utc)
+    when = datetime(2026, 1, 9, 14, 5, tzinfo=UTC)
     rows = [
         f"{model:<10}|{ms:>10.1f} ms|",   # left 10, right 10, 1 dp
         f"{model:^10}|{toks:>12,}|",      # centre; thousands sep
