@@ -1,0 +1,10 @@
+httpx
+pydantic
+pydantic-settings
+tiktoken
+numpy
+jinja2
+mcp>=2
+aiohttp
+pytest
+pytest-asyncio

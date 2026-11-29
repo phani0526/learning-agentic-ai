@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  volume-1:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: volumes/01-llm-foundations
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r code/requirements.txt ruff pillow
+
+      - name: Lint the code listings
+        run: ruff check --select E,F,W,B,UP,RUF --ignore E501,RUF001,RUF003,E702 code
+
+      - name: Run every listing
+        working-directory: volumes/01-llm-foundations/code
+        run: |
+          for f in c*.py; do
+            case "$f" in c14_client.py|c14_stub.py) continue;; esac   # need a model server; covered by pytest
+            echo "::group::$f"
+            timeout 120 python "$f"
+            echo "::endgroup::"
+          done
+
+      - name: Test the LLM client (mocked and over real HTTP)
+        working-directory: volumes/01-llm-foundations/code
+        run: pytest -q
+
+      - name: Check the web edition builds
+        working-directory: volumes/01-llm-foundations/book
+        run: python build_web.py
