@@ -39,6 +39,14 @@ Plus 13 full-page diagrams, a cheat sheet, interview questions with model answer
 | **Python for Agentic AI**: the modern Python you build agents with, from types and Pydantic to async, HTTP, testing, packaging and a capstone agent | 65 | [PDF](docs/handbooks/Python-for-Agentic-AI.pdf) |
 | **Building Applications with AI: Field Manual**: a visual map of models, prompting, RAG, tools, MCP and agents, adapting models, quality and cost | 31 | [PDF](docs/handbooks/Building-AI-Applications-Field-Manual.pdf) |
 
+### Cheat sheets (A3, print-ready)
+
+| Sheet | Covers | Download |
+|-------|--------|----------|
+| **asyncio** | event loop, tasks, TaskGroup, cancellation and timeouts, queues, sync/async boundaries, testing | [PDF](docs/cheatsheets/Asyncio_Cheat_Sheet_A3.pdf) |
+| **httpx and Pydantic v2** | shared client, timeouts, retries, streaming, testing; models, validators, settings, tool schemas | [PDF](docs/cheatsheets/httpx_Pydantic_Cheat_Sheet_A3.pdf) |
+| **pytest and agent essentials** | fixtures, parametrize, mocking, async tests; uv, tenacity retries, logging | [PDF](docs/cheatsheets/pytest_Agent_Essentials_Cheat_Sheet_A3.pdf) |
+
 ## Repository layout
 
 ```
@@ -46,7 +54,8 @@ learning-agentic-ai/
 ├── docs/                        GitHub Pages site (built output, committed)
 │   ├── index.html               series landing page
 │   ├── llm-foundations/         Volume 1: web edition, PDFs, code zip
-│   └── handbooks/               more handbooks (PDF)
+│   ├── handbooks/               more handbooks (PDF)
+│   └── cheatsheets/             A3 cheat sheets (PDF)
 ├── volumes/
 │   ├── 01-llm-foundations/
 │   │   ├── book/                page sources and build scripts

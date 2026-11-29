@@ -30,6 +30,7 @@ a:focus-visible{outline:3px solid #a5b4fc;outline-offset:2px}
 .more{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
 .more article{padding:20px;border-radius:18px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
 .more h3{margin:4px 0 6px;font-size:19px;line-height:1.25}.more p{margin:0 0 14px;color:var(--soft);font-size:15px;flex:1}
+.sub{color:var(--soft);margin:-4px 0 14px;font-size:15px}
 .st2{font-size:13px;font-weight:600;color:#6366f1}
 .more a{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
 footer{margin-top:40px;font-size:14px;color:var(--soft)}footer a{color:inherit}
@@ -47,6 +48,19 @@ footer{margin-top:40px;font-size:14px;color:var(--soft)}footer a{color:inherit}
 <article><span class="st2">Visual reference · 31 pages · 2026.1</span><h3>Building Applications with AI: Field Manual</h3>
 <p>The zoomed-out map of AI applications in diagrams: models, prompting, RAG and memory, tools, MCP and agents, adapting models, quality, cost and latency, blueprints and a mini-glossary.</p>
 <a href="handbooks/Building-AI-Applications-Field-Manual.pdf">Download PDF</a></article>
+</section>
+<h2 class="sec">Cheat sheets</h2>
+<p class="sub">One A3 landscape page each, print-ready. Every sheet runs from basic to expert, with code and the common pitfalls.</p>
+<section class="more" aria-label="Cheat sheets">
+<article><span class="st2">A3 · 1 page</span><h3>asyncio</h3>
+<p>Event loop, coroutines and tasks, TaskGroup, cancellation and timeouts, queues and semaphores, sync and async boundaries, testing, and asyncio across Python versions.</p>
+<a href="cheatsheets/Asyncio_Cheat_Sheet_A3.pdf">Download PDF</a></article>
+<article><span class="st2">A3 · 1 page</span><h3>httpx and Pydantic v2</h3>
+<p>One shared client, timeouts, retries, streaming LLM tokens, auth and testing without a network; then models, validators, parsing and dumping, settings and tool-call schemas.</p>
+<a href="cheatsheets/httpx_Pydantic_Cheat_Sheet_A3.pdf">Download PDF</a></article>
+<article><span class="st2">A3 · 1 page</span><h3>pytest and agent essentials</h3>
+<p>Fixtures, parametrize, mocking and async tests for agents; plus uv environments, retries with tenacity, and logging for observability.</p>
+<a href="cheatsheets/pytest_Agent_Essentials_Cheat_Sheet_A3.pdf">Download PDF</a></article>
 </section>
 <section class="how" aria-label="How the handbooks are made">
 <div><b>Tested code</b><p>Listings are cut from files that run and pass tests; outputs shown are real.</p></div>
