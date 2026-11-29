@@ -32,13 +32,21 @@ Plus 13 full-page diagrams, a cheat sheet, interview questions with model answer
 - **Screen PDF**: dense A4 with 700+ internal links and bookmarks, tagged for screen readers.
 - **Print PDF**: larger type, light code panels, mirrored margins for binding. Print it double-sided.
 
+### More handbooks
+
+| Handbook | Pages | Download |
+|----------|-------|----------|
+| **Python for Agentic AI**: the modern Python you build agents with, from types and Pydantic to async, HTTP, testing, packaging and a capstone agent | 65 | [PDF](docs/handbooks/Python-for-Agentic-AI.pdf) |
+| **Building Applications with AI: Field Manual**: a visual map of models, prompting, RAG, tools, MCP and agents, adapting models, quality and cost | 31 | [PDF](docs/handbooks/Building-AI-Applications-Field-Manual.pdf) |
+
 ## Repository layout
 
 ```
 learning-agentic-ai/
 ├── docs/                        GitHub Pages site (built output, committed)
 │   ├── index.html               series landing page
-│   └── llm-foundations/         Volume 1: web edition, PDFs, code zip
+│   ├── llm-foundations/         Volume 1: web edition, PDFs, code zip
+│   └── handbooks/               more handbooks (PDF)
 ├── volumes/
 │   ├── 01-llm-foundations/
 │   │   ├── book/                page sources and build scripts
